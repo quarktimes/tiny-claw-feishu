@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+*.class
+*.jar
+*.war
+*.log
+.DS_Store
+workspace/.claw/traces/
+dependency-reduced-pom.xml
+logs/
