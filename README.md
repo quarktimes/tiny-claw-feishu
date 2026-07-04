@@ -2,7 +2,7 @@
 
 极简 AI Agent "操作系统"的 Java 实现，集成飞书（Lark）机器人。
 
-基于 **辛架工程（Harness Engineering）** 理念，只暴露四个图灵完备的原子工具给 LLM：
+基于 **Harness Engineering** 理念，只暴露四个图灵完备的原子工具给 LLM：
 **Read**、**Write**、**Edit**、**Bash**。
 
 ## 构建
